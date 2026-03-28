@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "68af28ffc2dfd27b4f135c80",
+    "first_name": "John",
+    "last_name": "Doe",
+    "gender": "Male",
+    "email": "john@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af29e1c2dfd27b4f135c82",
+    "first_name": "David",
+    "last_name": "Brown",
+    "gender": "Male",
+    "email": "david@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af2af8c2dfd27b4f135c84",
+    "first_name": "Alice",
+    "last_name": "Smith",
+    "gender": "Female",
+    "email": "alice@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af2b04c2dfd27b4f135c86",
+    "first_name": "Michael",
+    "last_name": "Johnson",
+    "gender": "Male",
+    "email": "michael@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af2b0ec2dfd27b4f135c88",
+    "first_name": "Sophia",
+    "last_name": "Williams",
+    "gender": "Female",
+    "email": "sophia@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af2e1f709b24fe3cabeaea",
+    "first_name": "Devang",
+    "last_name": "Tripathi",
+    "gender": "Male",
+    "email": "tripathidevang99@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68af2e4dbbafdfc985bc745d",
+    "first_name": "Devansh",
+    "last_name": "",
+    "gender": "",
+    "email": "tripathidevansh99@gmail.com",
+    "__v": 0
+  }
+]
